@@ -1,6 +1,10 @@
 # Orbital Economics
 
-A free, interactive 28-question economics quiz inspired by MIT OpenCourseWare. Play it at https://seshnflow.github.io/orbital-economics/
+A free flight through six economics worlds inspired by MIT OpenCourseWare, plus a Colorado apartment-building capstone. Play it at https://seshnflow.github.io/orbital-economics/
+
+The saucer stays level. Click a world to fly there. Land to open that course. Return to orbit when you are done.
+
+W forward, A and D turn, Space rises, C drops.
 
 Download the [Real-World Economics Study Guide (PDF)](https://seshnflow.github.io/orbital-economics/Real_World_Economics_Study_Guide.pdf).
 
@@ -15,8 +19,8 @@ Adapted from six MIT OpenCourseWare courses (https://ocw.mit.edu). Changes were 
 5. Frank Schilbach. 14.13 Psychology and Economics, Spring 2020. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/. License: CC BY-NC-SA 4.0.
 6. Esther Duflo and Benjamin Olken. 14.771 Development Economics, Fall 2021. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu/courses/14-771-development-economics-fall-2021/. License: CC BY-NC-SA 4.0.
 
-The source courses are used under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), and this quiz and study guide are shared under the same license. Not affiliated with or endorsed by MIT or MIT OpenCourseWare. For education only, not financial advice.
+The source courses are used under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), and this game and study guide are shared under the same license. Not affiliated with or endorsed by MIT or MIT OpenCourseWare. For education only, not financial advice.
 
-Built with React, React DOM and Scheduler (MIT License). See [LICENSE.md](LICENSE.md).
+Built with Three.js (MIT License) and React, React DOM and Scheduler (MIT License). See [LICENSE.md](LICENSE.md).
 
 Adapted and built by SeshNFlow · December 2026
